@@ -43,6 +43,10 @@ subtitle = ""
 
 <table class="no-hover-effect-or-stripes" style="border-collapse: collapse;">
 <tr class="news-item">
+    <td style="border: none;">12/2026</td>
+    <td style="border: none;">Five papers from SALT are accepted to <a href="https://iclr.cc/">ICLR 2027</a>, covering scaling laws for simulation fidelity, multi-agent collusion, adaptive teaching, proactive agents, and how AI agents impact the workforce!</td>
+  </tr>
+<tr class="news-item">
     <td style="border: none;">9/2026</td>
     <td style="border: none;">Two papers from SALT are accepted to <a href="https://neurips.cc/">NeurIPS 2026</a>, and <a href="https://arxiv.org/abs/2605.29392"><em>Offloading Score: Measuring AI Reliance Through Counterfactual Workflows</em></a> is selected for an <strong>oral presentation</strong>!</td>
   </tr>
