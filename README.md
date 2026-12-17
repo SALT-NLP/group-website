@@ -163,7 +163,7 @@ This website is built with [Hugo Blox](https://docs.hugoblox.com/), a framework 
 ## Deployment
 The group website is currently deployed on a server provided by [Stanford Domains](https://domains.stanford.edu/) under the cpanel called `salt` (server IP `146.190.148.141`). The corresponding domain name is https://saltlab.stanford.edu/.
 
-The GitHub workflow ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)) still builds the site on every commit to `main`, but it can no longer upload to the server because the server blocks GitHub's IPs. Until that's fixed, deploy manually with the script below.
+The GitHub workflow ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)) no longer runs on every commit to `main`; trigger it on demand from the repository's Actions tab ("Deploy Hugo Site" → "Run workflow") or with `gh workflow run deploy.yml`. It builds the site and updates the `deploy` branch, but it can no longer upload to the server because the server blocks GitHub's IPs. Until that's fixed, deploy manually with the script below.
 
 ### Deploy with `scripts/deploy.sh`
 Requirements: [Hugo](https://docs.hugoblox.com/getting-started/install-hugo/) (extended, v0.121.2 to match CI) and SSH access to the server (your public key must be authorized for the `saltsudo` account, e.g. via cPanel → "SSH Access").
